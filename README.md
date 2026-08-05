@@ -2,7 +2,7 @@
 
 A real-time NFL player stats display using an ESP32 and ILI9341 TFT display. Fetches live game data from ESPN's public API and cycles through player statistics on a 2.8" SPI display.
 
-![License](https://img.shields.io/github/license/brenareilly/esp32-nfl-stats-tracker)
+![License](https://img.shields.io/github/license/FloydBee16/esp32-nfl-stats-tracker)
 ![Platform](https://img.shields.io/badge/platform-ESP32-blue.svg)
 ![Display](https://img.shields.io/badge/display-ILI9341-green.svg)
 
