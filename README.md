@@ -1,4 +1,4 @@
-# 🏈 ESP32 NFL Stats Tracker
+# 🏈 ESP32 NFL live Stats Tracker
 
 A real-time NFL player stats display using an ESP32 and ILI9341 TFT display. Fetches live game data from ESPN's public API and cycles through player statistics on a 2.8" SPI display.
 
