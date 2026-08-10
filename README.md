@@ -75,4 +75,4 @@ Connect as follows:
 
 ### Code Configuration
 
-Edit these values in the sketch before uploading:
+Edit these values in the sketch before uploading: WIFI SSID & PASSWORD, Favorite team BitMap (include identifier)
